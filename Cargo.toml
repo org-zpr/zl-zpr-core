@@ -13,7 +13,7 @@ rust-version = "1.98.1"
 aws-lc-rs = "1.17"
 capnp = { version = "0.27.3", features = ["sync_reader"] }
 capnp-rpc = "0.27.3"
-cbpf-rs = { git = "https://github.com/org-zpr/zl-zpr-utils.git", tag = "cbpf-rs-v0.2.0" }
+cbpf-rs = { git = "https://github.com/org-zpr/zl-zpr-utils.git", tag = "cbpf-rs-v0.2.1" }
 clap = { version = "4.5.23", features = ["derive"] }
 clap_complete = "4.5.57"
 ip4sum = "0.1.0"
@@ -28,7 +28,7 @@ tracing-subscriber = "0.3.20"
 x509-cert = "0.3.0"
 zpr = { git = "https://github.com/org-zpr/zl-zpr-common.git", tag = "zl-v0.32.0", features = ["vsapi", "policy"] }
 zpr-ext = { git = "https://github.com/org-zpr/zl-zpr-utils.git", tag = "zpr-ext-v0.6.1" }
-zpr-utils = { git = "https://github.com/org-zpr/zl-zpr-utils.git", tag = "zpr-utils-v0.2.3" }
+zpr-utils = { git = "https://github.com/org-zpr/zl-zpr-utils.git", tag = "zpr-utils-v0.2.4" }
 
 [profile.release]
 panic = "abort"

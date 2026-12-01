@@ -7,7 +7,7 @@ on:
 
 jobs:
   notify:
-    uses: org-zpr/zpr-dev-tools/.github/workflows/pr-review-notify.yml@main
+    uses: org-zpr/zl-zpr-dev-tools/.github/workflows/pr-review-notify.yml@v1.5.1
     secrets:
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_ALERT_WEBHOOK_URL }}
 
